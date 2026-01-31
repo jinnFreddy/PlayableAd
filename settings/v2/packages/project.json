@@ -1,0 +1,28 @@
+{
+  "__version__": "1.0.6",
+  "custom_joint_texture_layouts": [],
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "Weapon"
+      },
+      {
+        "index": 2,
+        "name": "Resource"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 7,
+      "1": 7,
+      "2": 7
+    },
+    "fixedTimeStep": 0.008
+  },
+  "layer": [
+    {
+      "name": "Crafting",
+      "value": 1
+    }
+  ]
+}

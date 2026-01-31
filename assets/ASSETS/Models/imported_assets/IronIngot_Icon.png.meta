@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237@6c48a",
+      "displayName": "IronIngot_Icon",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237@f9941",
+      "displayName": "IronIngot_Icon",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 1.5,
+        "offsetY": -13,
+        "trimX": 10,
+        "trimY": 100,
+        "width": 495,
+        "height": 338,
+        "rawWidth": 512,
+        "rawHeight": 512,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -247.5,
+            -169,
+            0,
+            247.5,
+            -169,
+            0,
+            -247.5,
+            169,
+            0,
+            247.5,
+            169,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            10,
+            412,
+            505,
+            412,
+            10,
+            74,
+            505,
+            74
+          ],
+          "nuv": [
+            0.01953125,
+            0.14453125,
+            0.986328125,
+            0.14453125,
+            0.01953125,
+            0.8046875,
+            0.986328125,
+            0.8046875
+          ],
+          "minPos": [
+            -247.5,
+            -169,
+            0
+          ],
+          "maxPos": [
+            247.5,
+            169,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "5ee3fe68-c4d6-41c3-a09f-7638ca7cb237@6c48a"
+  }
+}
